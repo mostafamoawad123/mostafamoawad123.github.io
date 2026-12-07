@@ -6,6 +6,7 @@
 <title>Mostafa Moawad — Mobile app developer, front-end, UI/UX</title>
 <meta name="description" content="Mostafa Moawad, mobile app developer and front-end/UI-UX designer. Recent programming graduate in Beni Suef, Egypt.">
 <link rel="icon" href="data:,">
+<meta name="theme-color" content="#f6f3ee">
 <style>
 html, body { margin: 0; padding: 0; min-height: 100%; background: #f6f3ee; }
 body { background: #f6f3ee; }
@@ -18,6 +19,13 @@ body { background: #f6f3ee; }
   --b-indigo-soft: #e9e7ff;
   --b-warm: #ff6b35;
   --b-warm-soft: #ffe6da;
+  --b-warm-ink: #a83a12;
+  --b-indigo-ink: #3b34d6;
+  --b-surface: #ffffff;
+  --b-body: #2a2833;
+  --b-shadow-1: 0 2px 10px rgba(20, 19, 26, 0.06);
+  --b-shadow-2: 0 4px 18px rgba(20, 19, 26, 0.07);
+  --b-border: rgba(20, 19, 26, 0.10);
   --b-font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   background:
     radial-gradient(60% 40% at 88% -4%, rgba(59, 52, 214, 0.13), transparent 70%),
@@ -59,7 +67,7 @@ body { background: #f6f3ee; }
   line-height: 0.94;
   letter-spacing: -0.045em;
 }
-.b-name-accent { color: var(--b-indigo); }
+.b-name-accent { color: var(--b-indigo-ink); }
 .b-role {
   margin: 20px 0 0;
   font-size: clamp(12px, 1.5vw, 13px);
@@ -91,7 +99,7 @@ body { background: #f6f3ee; }
 .b-btn-solid { background: var(--b-indigo); color: #fff; box-shadow: 0 14px 28px rgba(59, 52, 214, 0.28); }
 .b-btn-solid:hover { transform: translateY(-2px); box-shadow: 0 20px 36px rgba(59, 52, 214, 0.34); }
 .b-btn-line { border: 2px solid var(--b-ink); color: var(--b-ink); background: transparent; }
-.b-btn-line:hover { transform: translateY(-2px); background: #fff; }
+.b-btn-line:hover { transform: translateY(-2px); background: var(--b-surface); }
 
 .b-stats {
   list-style: none;
@@ -102,10 +110,10 @@ body { background: #f6f3ee; }
   padding: 0;
 }
 .b-stats li {
-  background: #fff;
+  background: var(--b-surface);
   border-radius: 16px;
   padding: 14px 12px;
-  box-shadow: 0 2px 10px rgba(20, 19, 26, 0.06);
+  box-shadow: var(--b-shadow-1);
 }
 .b-stats strong { display: block; font-size: clamp(14px, 1.8vw, 16px); font-weight: 700; line-height: 1.3; }
 .b-stats span { display: block; margin-top: 3px; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--b-ink-2); }
@@ -139,9 +147,9 @@ body { background: #f6f3ee; }
   width: 100%;
   border-radius: 28px;
   overflow: hidden;
-  border: 6px solid #fff;
+  border: 6px solid var(--b-surface);
   box-shadow: 0 24px 50px rgba(20, 19, 26, 0.22);
-  background: #fff;
+  background: var(--b-surface);
 }
 .b-frame img {
   display: block;
@@ -162,7 +170,7 @@ body { background: #f6f3ee; }
   height: 38px;
   border-radius: 12px;
   background: var(--b-ink);
-  color: #fff;
+  color: var(--b-bg);
   font-size: 13px;
   font-weight: 700;
   letter-spacing: 0.04em;
@@ -176,12 +184,12 @@ body { background: #f6f3ee; }
 }
 
 .b-card {
-  background: #fff;
+  background: var(--b-surface);
   border-radius: 28px;
   padding: clamp(22px, 3.6vw, 34px);
-  box-shadow: 0 4px 18px rgba(20, 19, 26, 0.07);
+  box-shadow: var(--b-shadow-2);
 }
-.b-about p { margin: 0; font-size: clamp(16px, 1.9vw, 18px); color: #2a2833; }
+.b-about p { margin: 0; font-size: clamp(16px, 1.9vw, 18px); color: var(--b-body); }
 .b-about p + p { margin-top: 14px; color: var(--b-ink-2); }
 
 .b-chips { list-style: none; display: flex; flex-wrap: wrap; gap: 10px; margin: 0; padding: 0; }
@@ -193,8 +201,8 @@ body { background: #f6f3ee; }
   transition: transform 0.2s ease;
 }
 .b-chip:hover { transform: translateY(-2px); }
-.b-chip-indigo { background: var(--b-indigo-soft); color: var(--b-indigo); }
-.b-chip-warm { background: var(--b-warm-soft); color: #a83a12; }
+.b-chip-indigo { background: var(--b-indigo-soft); color: var(--b-indigo-ink); }
+.b-chip-warm { background: var(--b-warm-soft); color: var(--b-warm-ink); }
 
 .b-timeline { list-style: none; margin: 0; padding: 0 0 0 26px; position: relative; }
 .b-timeline::before {
@@ -215,18 +223,18 @@ body { background: #f6f3ee; }
   width: 16px;
   height: 16px;
   border-radius: 50%;
-  background: #fff;
+  background: var(--b-surface);
   border: 3px solid var(--b-indigo);
 }
 .b-step-body {
-  background: #fff;
+  background: var(--b-surface);
   border-radius: 18px;
   padding: 14px 20px;
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
   gap: 6px 16px;
-  box-shadow: 0 2px 10px rgba(20, 19, 26, 0.06);
+  box-shadow: var(--b-shadow-1);
 }
 .b-step-label { font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--b-ink-2); min-width: 92px; }
 .b-step-value { font-size: 16px; font-weight: 700; }
@@ -236,10 +244,10 @@ body { background: #f6f3ee; }
   display: flex;
   align-items: flex-start;
   gap: 12px;
-  background: #fff;
+  background: var(--b-surface);
   border-radius: 20px;
   padding: 18px 20px;
-  box-shadow: 0 2px 10px rgba(20, 19, 26, 0.06);
+  box-shadow: var(--b-shadow-1);
 }
 .b-cert p { margin: 0; font-size: 15px; font-weight: 700; line-height: 1.4; }
 .b-cert-mark {
@@ -287,6 +295,78 @@ body { background: #f6f3ee; }
 
 .b-foot { margin: 0; padding: 26px 0 44px; font-size: 13px; color: var(--b-ink-2); }
 
+/* theme toggle */
+.b-theme-toggle {
+  position: fixed;
+  top: max(14px, calc(env(safe-area-inset-top, 0px) + 10px));
+  right: max(14px, calc(env(safe-area-inset-right, 0px) + 10px));
+  z-index: 60;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  border: 1px solid var(--b-border);
+  border-radius: 50%;
+  background: var(--b-surface);
+  color: var(--b-ink);
+  box-shadow: 0 6px 18px rgba(20, 19, 26, 0.16);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.b-theme-toggle:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(20, 19, 26, 0.2); }
+.b-theme-toggle:active { transform: translateY(0) scale(0.96); }
+.b-theme-toggle:focus-visible { outline: 3px solid var(--b-indigo-ink); outline-offset: 3px; }
+.b-theme-toggle svg { display: block; width: 22px; height: 22px; }
+.b-theme-toggle .icon-sun { display: none; }
+html[data-theme="dark"] .b-theme-toggle .icon-sun { display: block; }
+html[data-theme="dark"] .b-theme-toggle .icon-moon { display: none; }
+
+@media (max-width: 420px) {
+  .b-theme-toggle { width: 44px; height: 44px; top: max(12px, calc(env(safe-area-inset-top, 0px) + 8px)); right: max(12px, calc(env(safe-area-inset-right, 0px) + 8px)); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html, body, .b-page, .b-card, .b-stats li, .b-step-body, .b-cert, .b-frame, .b-num, .b-btn-line, .b-chip, .b-theme-toggle {
+    transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease, transform 0.2s ease;
+  }
+}
+
+/* dark theme */
+html[data-theme="dark"] { background: #12111a; color-scheme: dark; }
+html[data-theme="dark"] body { background: #12111a; }
+html[data-theme="dark"] .b-page {
+  --b-bg: #12111a;
+  --b-ink: #f4f1ea;
+  --b-ink-2: #a6a2b8;
+  --b-indigo: #4a42e8;
+  --b-indigo-soft: rgba(140, 134, 255, 0.16);
+  --b-indigo-ink: #b3aeff;
+  --b-warm: #ff7d4d;
+  --b-warm-soft: rgba(255, 125, 77, 0.16);
+  --b-warm-ink: #ffb494;
+  --b-surface: #1b1926;
+  --b-body: #ded9ea;
+  --b-shadow-1: 0 2px 10px rgba(0, 0, 0, 0.45);
+  --b-shadow-2: 0 6px 22px rgba(0, 0, 0, 0.5);
+  --b-border: rgba(255, 255, 255, 0.10);
+  background:
+    radial-gradient(60% 40% at 88% -4%, rgba(120, 112, 255, 0.20), transparent 70%),
+    radial-gradient(40% 30% at 4% 10%, rgba(255, 107, 53, 0.14), transparent 70%),
+    var(--b-bg);
+}
+html[data-theme="dark"] .b-card,
+html[data-theme="dark"] .b-stats li,
+html[data-theme="dark"] .b-step-body,
+html[data-theme="dark"] .b-cert {
+  box-shadow: inset 0 0 0 1px var(--b-border), var(--b-shadow-1);
+}
+html[data-theme="dark"] .b-frame { box-shadow: 0 24px 50px rgba(0, 0, 0, 0.55); }
+html[data-theme="dark"] .b-btn-line:hover { background: var(--b-surface); }
+html[data-theme="dark"] .b-theme-toggle { box-shadow: 0 6px 18px rgba(0, 0, 0, 0.5); }
+html[data-theme="dark"] .b-theme-toggle:hover { box-shadow: 0 10px 24px rgba(0, 0, 0, 0.55); }
+
 @media (max-width: 700px) {
   .b-stats { display: none; }
 }
@@ -307,8 +387,20 @@ body { background: #f6f3ee; }
 }
 
 </style>
+<script>
+(function () {
+  try {
+    var t = localStorage.getItem('mm-theme');
+    if (t === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+  } catch (e) {}
+})();
+</script>
 </head>
 <body>
+<button type="button" class="b-theme-toggle" id="themeToggle" aria-label="Switch to dark theme" aria-pressed="false" title="Switch to dark theme">
+  <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+  <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.5"></circle><path d="M12 2.2v2.4M12 19.4v2.4M4.4 4.4l1.7 1.7M17.9 17.9l1.7 1.7M2.2 12h2.4M19.4 12h2.4M4.4 19.6l1.7-1.7M17.9 6.1l1.7-1.7"></path></svg>
+</button>
 <div class="b-page">
   <div class="b-shell">
 
@@ -402,5 +494,32 @@ body { background: #f6f3ee; }
     <footer class="b-foot">Details taken from Mostafa's CV, December 2026. No projects are listed yet.</footer>
   </div>
 </div>
+<script>
+(function () {
+  var root = document.documentElement;
+  var btn = document.getElementById('themeToggle');
+  var meta = document.querySelector('meta[name="theme-color"]');
+
+  function apply(theme) {
+    var dark = theme === 'dark';
+    if (dark) { root.setAttribute('data-theme', 'dark'); } else { root.removeAttribute('data-theme'); }
+    var label = dark ? 'Switch to light theme' : 'Switch to dark theme';
+    btn.setAttribute('aria-pressed', dark ? 'true' : 'false');
+    btn.setAttribute('aria-label', label);
+    btn.setAttribute('title', label);
+    if (meta) { meta.setAttribute('content', dark ? '#12111a' : '#f6f3ee'); }
+  }
+
+  var saved = null;
+  try { saved = localStorage.getItem('mm-theme'); } catch (e) {}
+  apply(saved === 'dark' ? 'dark' : 'light');
+
+  btn.addEventListener('click', function () {
+    var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    apply(next);
+    try { localStorage.setItem('mm-theme', next); } catch (e) {}
+  });
+})();
+</script>
 </body>
 </html>
