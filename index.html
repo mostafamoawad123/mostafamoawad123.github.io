@@ -315,6 +315,43 @@ body { background: #f6f3ee; }
   .b-project-shot img { height: auto; }
 }
 
+/* learning projects */
+.b-learn { margin-top: clamp(26px, 4vw, 40px); }
+.b-learn-head { margin: 0 0 6px; }
+.b-learn-head h3 { margin: 0; font-size: clamp(20px, 2.4vw, 24px); letter-spacing: -0.02em; }
+.b-learn-note { margin: 0 0 16px; font-size: 14.5px; color: var(--b-ink-2); max-width: 62ch; }
+.b-learn-grid { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+.b-learn-card {
+  background: var(--b-surface);
+  border-radius: 20px;
+  padding: 18px 20px;
+  box-shadow: var(--b-shadow-1);
+}
+.b-learn-card h4 {
+  margin: 0 0 6px;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  line-height: 1.35;
+}
+.b-learn-card p { margin: 0; font-size: 14.5px; line-height: 1.55; color: var(--b-body); }
+.b-learn-stack { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0 0; padding: 0; }
+.b-learn-stack .b-chip { padding: 5px 11px; font-size: 12px; border-radius: 10px; }
+.b-learn-tag {
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: var(--b-indigo-soft);
+  color: var(--b-indigo-ink);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
 .b-contact {
   background: var(--b-indigo);
   color: #fff;
@@ -402,6 +439,7 @@ html[data-theme="dark"] .b-page {
 }
 html[data-theme="dark"] .b-card,
 html[data-theme="dark"] .b-project,
+html[data-theme="dark"] .b-learn-card,
 html[data-theme="dark"] .b-stats li,
 html[data-theme="dark"] .b-step-body,
 html[data-theme="dark"] .b-cert {
@@ -506,7 +544,46 @@ html[data-theme="dark"] .b-theme-toggle:hover { box-shadow: 0 10px 24px rgba(0, 
           </div>
         </div>
       </article>
+
+      <div class="b-learn">
+        <div class="b-learn-head"><h3>Learning projects</h3></div>
+        <p class="b-learn-note">Small apps I built while learning Flutter. They are practice and learning exercises, not client work.</p>
+        <div class="b-learn-grid">
+          <article class="b-learn-card">
+            <h4>Friendly Task AI</h4>
+            <p>A task app: add a task and it saves automatically, so it is still there after the app is closed. A counter keeps track of how many are done, each task can be marked done or deleted, and the layout adapts to the screen.</p>
+            <ul class="b-learn-stack">
+              <li class="b-chip b-chip-indigo">Flutter</li>
+              <li class="b-chip b-chip-indigo">Dart</li>
+              <li class="b-chip b-chip-indigo">Shared Preferences</li>
+            </ul>
+          </article>
+          <article class="b-learn-card">
+            <h4>Words of the Prophet <span class="b-learn-tag">In progress</span></h4>
+            <p>An app that shows a saying of the Prophet Muhammad every day. Simple and light, and still at the beginning.</p>
+          </article>
+          <article class="b-learn-card">
+            <h4>Multi-Speed Timer</h4>
+            <p>Three timers running at the same time, in microseconds, milliseconds and seconds, each with start, stop and cancel.</p>
+            <ul class="b-learn-stack">
+              <li class="b-chip b-chip-indigo">Flutter</li>
+            </ul>
+          </article>
+          <article class="b-learn-card">
+            <h4>Day, date and time</h4>
+            <p>Shows the day, date and time updating live: the day flips at midnight, and the clock every second.</p>
+            <ul class="b-learn-stack">
+              <li class="b-chip b-chip-indigo">Flutter</li>
+            </ul>
+          </article>
+          <article class="b-learn-card">
+            <h4>Online store <span class="b-learn-tag">First version</span></h4>
+            <p>Register or log in, a home page, products in a drawer with their prices and one-tap add to cart, then a cart with a running total and a remove button before checkout.</p>
+          </article>
+        </div>
+      </div>
     </section>
+
 
     <section class="b-section">
       <div class="b-head"><span class="b-num">03</span><h2>Technical skills</h2></div>
