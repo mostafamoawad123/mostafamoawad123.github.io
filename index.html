@@ -303,6 +303,13 @@ body { background: #f6f3ee; }
   text-transform: uppercase;
 }
 .b-project-body h3 { margin: 0; font-size: clamp(21px, 2.6vw, 26px); line-height: 1.25; letter-spacing: -0.02em; }
+.b-project-body p.b-project-name {
+  margin: -2px 0 0;
+  font-size: clamp(15px, 1.9vw, 17px);
+  font-weight: 700;
+  color: var(--b-ink-2);
+  letter-spacing: 0;
+}
 .b-project-body p { margin: 0; font-size: clamp(15px, 1.7vw, 16.5px); color: var(--b-body); }
 .b-project-body p + p { color: var(--b-ink-2); }
 .b-project-chips { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin: 2px 0 0; padding: 0; }
@@ -531,7 +538,8 @@ html[data-theme="dark"] .b-theme-toggle:hover { box-shadow: 0 10px 24px rgba(0, 
         </a>
         <div class="b-project-body">
           <span class="b-project-tag">Live project · 2026</span>
-          <h3>Hind Koshary — online ordering site</h3>
+          <h3 translate="no">Hind Koshary — online ordering site</h3>
+          <p class="b-project-name" lang="ar" dir="rtl" translate="no">كشري هند</p>
           <p>A one-page ordering site for a 24-hour koshary restaurant in Faisal, Giza. It is Arabic and right-to-left throughout, built for a phone in one hand: the full menu with a price for every size, a cart that keeps a running total, delivery areas that add their own fee, and a checkout that sends the finished order to the restaurant's WhatsApp.</p>
           <p>Behind the page, a Google Apps Script backend writes every order to a Google Sheet, and a staff dashboard plus a live alert page show new orders at the counter as they arrive.</p>
           <ul class="b-project-chips">
