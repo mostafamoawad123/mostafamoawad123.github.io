@@ -7,7 +7,7 @@ Shared: `site.css` (styles), `site.js` (light/dark toggle), `lang.js` (Arabic/En
 
 ## Swap the hero photo
 
-Replace **`photo.jpg`** with a new picture, keeping the same file name.
+Replace **`photo.jpg`** with a new picture, keeping the same file name. Any portrait shape works: the card follows the photo and never crops or stretches it.
 Use a portrait crop, roughly 4:5 (for example 820×1025 px). Nothing else needs changing.
 
 ## Turn on the contact form (EmailJS)

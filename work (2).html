@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-page="work">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mostafa Moawad — Work</title>
+<meta name="description" content="Work by Mostafa Moawad: a live ordering site for a koshary restaurant, plus Flutter learning projects.">
+<link rel="icon" href="data:,">
+<meta name="theme-color" content="#f6f3ee">
+<link rel="stylesheet" href="site.css?v=20261216-2">
+<script>
+(function () {
+  try {
+    if (localStorage.getItem('mm-theme') === 'dark') { document.documentElement.setAttribute('data-theme', 'dark'); }
+  } catch (e) {}
+  try {
+    if (localStorage.getItem('mm-lang') === 'ar') {
+      var h = document.documentElement;
+      h.setAttribute('lang', 'ar');
+      h.setAttribute('dir', 'rtl');
+    }
+  } catch (e) {}
+})();
+</script>
+</head>
+<body>
+
+<header class="b-nav">
+  <div class="b-nav-inner">
+    <a class="b-brand" href="index.html" data-i18n="brand">Mostafa Moawad</a>
+    <nav class="b-nav-links" aria-label="Pages">
+      <a href="index.html" data-i18n="nav-about">About</a>
+      <a href="work.html" aria-current="page" data-i18n="nav-work">Work</a>
+      <a href="contact.html" data-i18n="nav-contact">Contact</a>
+    </nav>
+    <div class="b-nav-tools">
+      <button type="button" class="b-icon-btn" id="themeToggle" aria-label="Switch to dark theme" aria-pressed="false" title="Switch to dark theme">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.5"></circle><path d="M12 2.2v2.4M12 19.4v2.4M4.4 4.4l1.7 1.7M17.9 17.9l1.7 1.7M2.2 12h2.4M19.4 12h2.4M4.4 19.6l1.7-1.7M17.9 6.1l1.7-1.7"></path></svg>
+      </button>
+      <button type="button" class="b-icon-btn b-lang-btn" id="langToggle" aria-label="Switch to Arabic" title="Switch to Arabic">ع</button>
+    </div>
+  </div>
+</header>
+
+<main class="b-page">
+  <div class="b-shell">
+
+    <section class="b-section" style="padding-top: clamp(30px, 5vw, 60px);">
+      <div class="b-head"><span class="b-num">01</span><h2 data-i18n="work-title">Selected work</h2></div>
+      <p class="b-section-lede" data-i18n="work-lead">One live project, and the small apps I built while learning.</p>
+
+      <article class="b-project">
+        <div class="b-project-visual">
+          <div class="b-device">
+            <img src="hind.jpg?v=20261216-2" width="390" height="844" loading="lazy" data-i18n-alt="alt-project" alt="The Hind Koshary ordering site on a phone: logo, restaurant name, 24-hour badge, two WhatsApp order buttons and the delivery address.">
+          </div>
+        </div>
+        <div class="b-project-body">
+          <span class="b-project-tag" data-i18n="project-tag">Live project · 2026</span>
+          <h3 data-i18n="project-title">Hind Koshary — online ordering site</h3>
+          <p data-i18n="project-p1">A one-page ordering site for a 24-hour koshary restaurant in Faisal, Giza. It is Arabic and right-to-left throughout, built for a phone in one hand: the full menu with a price for every size, a cart that keeps a running total, delivery areas that add their own fee, and a checkout that sends the finished order to the restaurant's WhatsApp.</p>
+          <p data-i18n="project-p2">Behind the page, a Google Apps Script backend writes every order to a Google Sheet, and a staff dashboard plus a live alert page show new orders at the counter as they arrive.</p>
+          <ul class="b-project-chips">
+            <li class="b-chip b-chip-indigo">HTML · CSS · JavaScript</li>
+            <li class="b-chip b-chip-warm">Google Apps Script</li>
+            <li class="b-chip b-chip-indigo">Google Sheets</li>
+          </ul>
+          <div class="b-project-links">
+            <a class="b-btn b-btn-solid" href="https://mostafamoawad123.github.io/hind-restaurant/" target="_blank" rel="noopener" data-i18n="project-open">Open the live site</a>
+          </div>
+        </div>
+      </article>
+
+      <div class="b-learn">
+        <div class="b-learn-head"><h3 data-i18n="learn-title">Learning projects</h3></div>
+        <p class="b-learn-note" data-i18n="learn-note">Small apps I built while learning Flutter. They are practice and learning exercises, not client work.</p>
+        <div class="b-learn-grid">
+          <article class="b-learn-card">
+            <h4 data-i18n="learn1-title">Friendly Task AI</h4>
+            <p data-i18n="learn1-p">A task app: add a task and it saves automatically, so it is still there after the app is closed. A counter keeps track of how many are done, each task can be marked done or deleted, and the layout adapts to the screen.</p>
+            <ul class="b-learn-stack">
+              <li class="b-chip b-chip-indigo">Flutter</li>
+              <li class="b-chip b-chip-indigo">Dart</li>
+              <li class="b-chip b-chip-indigo">Shared Preferences</li>
+            </ul>
+          </article>
+          <article class="b-learn-card">
+            <h4 data-i18n="learn2-title">Text display and animation <span class="b-learn-tag">In progress</span></h4>
+            <p data-i18n="learn2-p">An app that displays text and animates it, simple and light, built to show a saying of the Prophet Muhammad every day. Still at the beginning.</p>
+          </article>
+          <article class="b-learn-card">
+            <h4 data-i18n="learn3-title">Multi-Speed Timer</h4>
+            <p data-i18n="learn3-p">Three timers running at the same time, in microseconds, milliseconds and seconds, each with start, stop and cancel.</p>
+            <ul class="b-learn-stack">
+              <li class="b-chip b-chip-indigo">Flutter</li>
+            </ul>
+          </article>
+          <article class="b-learn-card">
+            <h4 data-i18n="learn4-title">Day, date and time</h4>
+            <p data-i18n="learn4-p">Shows the day, date and time updating live: the day flips at midnight, and the clock every second.</p>
+            <ul class="b-learn-stack">
+              <li class="b-chip b-chip-indigo">Flutter</li>
+            </ul>
+          </article>
+          <article class="b-learn-card">
+            <h4 data-i18n="learn5-title">Online store <span class="b-learn-tag">First version</span></h4>
+            <p data-i18n="learn5-p">Register or log in, a home page, products in a drawer with their prices and one-tap add to cart, then a cart with a running total and a remove button before checkout.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<footer class="b-foot">
+  <div class="b-shell b-foot-inner">
+    <span data-i18n="foot">© 2026 Mostafa Moawad</span>
+    <nav class="b-foot-links" aria-label="Footer">
+      <a href="index.html" data-i18n="nav-about">About</a>
+      <a href="work.html" data-i18n="nav-work">Work</a>
+      <a href="contact.html" data-i18n="nav-contact">Contact</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="site.js?v=20261216-2"></script>
+<script src="lang.js?v=20261216-2"></script>
+</body>
+</html>
