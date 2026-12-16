@@ -227,13 +227,16 @@ html[data-theme="dark"] .b-icon-btn .icon-moon { display: none; }
   box-shadow: 0 24px 50px rgba(20, 19, 26, 0.22);
   background: var(--b-surface);
 }
-/* The hero photo lives in one file: assets/photo.jpg (see README). */
+/* The hero photo lives in one file: photo.jpg (see README).
+   height:auto is required: without it the width/height attributes on the
+   <img> win and the photo renders at full pixel height instead of 4:5. */
 .b-frame img {
   display: block;
   width: 100%;
+  height: auto;
   aspect-ratio: 4 / 5;
   object-fit: cover;
-  object-position: 50% 50%;
+  object-position: 50% 18%;
 }
 
 /* ---------- sections ---------- */
