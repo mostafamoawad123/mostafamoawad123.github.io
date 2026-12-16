@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Message sent · Mostafa Moawad</title>
+  <meta name="description" content="Your message was sent to Mostafa Moawad.">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="site-v2.css?v=20261216-3">
+</head>
+<body>
+<main class="b-shell" style="min-height:100vh;display:grid;place-items:center;padding:40px 0;">
+  <div class="b-card" style="max-width:540px;padding:34px 28px;text-align:center;">
+    <span class="b-pill" data-en="Sent" data-ar="تم الإرسال">Sent</span>
+    <h1 style="margin:16px 0 10px;font-size:clamp(26px,5vw,34px);letter-spacing:-0.02em;" data-en="Your message is on its way." data-ar="رسالتك في الطريق.">Your message is on its way.</h1>
+    <p style="margin:0 0 22px;color:var(--b-ink-2);font-size:16px;line-height:1.6;" data-en="Thanks for writing. I will reply to the email address you left." data-ar="شكرًا إنك كتبت. هرد على الإيميل اللي كتبته.">Thanks for writing. I will reply to the email address you left.</p>
+    <a class="b-btn b-btn-solid" href="index.html" data-en="Back to the site" data-ar="رجوع للموقع">Back to the site</a>
+    <p style="margin:18px 0 0;font-size:13px;color:var(--b-ink-2);">
+      <a href="contact.html" style="color:inherit;" data-en="Send another message" data-ar="ابعت رسالة تانية">Send another message</a>
+    </p>
+  </div>
+</main>
+<script>
+  (function () {
+    var lang = 'en', theme = 'light';
+    try { lang = localStorage.getItem('mm-lang') === 'ar' ? 'ar' : 'en'; } catch (e) {}
+    try { theme = localStorage.getItem('mm-theme') === 'dark' ? 'dark' : 'light'; } catch (e) {}
+    document.documentElement.setAttribute('data-theme', theme);
+    document.documentElement.lang = lang;
+    document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+    document.title = (lang === 'ar' ? 'تم إرسال الرسالة · مصطفى معوض' : 'Message sent · Mostafa Moawad');
+    var nodes = document.querySelectorAll('[data-en][data-ar]');
+    for (var i = 0; i < nodes.length; i++) {
+      nodes[i].textContent = lang === 'ar' ? nodes[i].getAttribute('data-ar') : nodes[i].getAttribute('data-en');
+    }
+  })();
+</script>
+</body>
+</html>

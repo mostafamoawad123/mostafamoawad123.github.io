@@ -7,7 +7,7 @@
 <meta name="description" content="Contact Mostafa Moawad, mobile app developer and front-end/UI-UX designer in Egypt: email, phone, WhatsApp.">
 <link rel="icon" href="data:,">
 <meta name="theme-color" content="#f6f3ee">
-<link rel="stylesheet" href="site-v2.css?v=20261216-2">
+<link rel="stylesheet" href="site-v2.css?v=20261216-3">
 <script>
 (function () {
   try {
@@ -61,7 +61,19 @@
 
     <section class="b-section">
       <div class="b-head"><span class="b-num">02</span><h2 data-i18n="form-title">Send a message</h2></div>
-      <form class="b-form" id="contactForm" novalidate>
+      <!-- Contact form delivery: FormSubmit (formsubmit.co).
+           No account, no keys, no password. The action below sends to
+           m.moawad.mostafa@gmail.com. The first submission triggers an
+           activation email to that inbox; until it is confirmed nothing
+           is delivered. That email also gives an obfuscated address
+           (https://formsubmit.co/el/xxxxxxx) that can replace the action
+           here to keep the raw address out of the page source. -->
+      <form class="b-form" id="contactForm" action="https://formsubmit.co/m.moawad.mostafa@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="New message from your portfolio site">
+        <input type="hidden" name="_next" value="https://mostafamoawad123.github.io/thank-you.html">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
         <div class="b-field">
           <label for="cf-name" data-i18n="form-name">Your name</label>
           <input id="cf-name" name="name" type="text" autocomplete="name" required placeholder="Your name" data-i18n-ph="form-name-ph">
@@ -75,9 +87,19 @@
           <textarea id="cf-message" name="message" rows="5" required placeholder="Write your message here" data-i18n-ph="form-message-ph"></textarea>
         </div>
         <button class="b-btn b-btn-solid" type="submit" id="cf-submit" data-i18n="form-send">Send message</button>
-        <p class="b-form-status" id="cf-status" role="status" aria-live="polite"></p>
         <p class="b-form-hint" data-i18n="form-hint">Prefer email? Write to <bdi>m.moawad.mostafa@gmail.com</bdi>.</p>
       </form>
+      <script>
+        /* stop a double submit while the browser is leaving for FormSubmit */
+        (function () {
+          var f = document.getElementById('contactForm');
+          if (!f) { return; }
+          f.addEventListener('submit', function () {
+            var b = document.getElementById('cf-submit');
+            if (b) { b.disabled = true; }
+          });
+        })();
+      </script>
     </section>
 
   </div>
@@ -94,8 +116,7 @@
   </div>
 </footer>
 
-<script src="site.js?v=20261216-2"></script>
-<script src="lang-v2.js?v=20261216-2"></script>
-<script src="contact.js?v=20261216-2"></script>
+<script src="site.js?v=20261216-3"></script>
+<script src="lang-v2.js?v=20261216-3"></script>
 </body>
 </html>
