@@ -555,14 +555,17 @@ html[dir="rtl"] .b-field textarea { text-align: right; }
   .b-btn:hover, .b-chip:hover, .b-icon-btn:hover { transform: none; }
 }
 
-/* second work project: two phone frames side by side */
+/* second work project: three phone frames in a row */
 .b-project-visual.b-pair {
   grid-auto-flow: column;
   grid-auto-columns: minmax(0, 1fr);
-  gap: clamp(8px, 1.6vw, 14px);
+  gap: clamp(12px, 2.8vw, 20px);
   align-items: center;
   width: 100%;
 }
-.b-pair .b-device { max-width: 100%; padding: 6px; border-radius: 22px; }
-.b-pair .b-device img { border-radius: 17px; }
+.b-pair .b-device { max-width: 100%; padding: 5px; border-radius: 20px; }
+.b-pair .b-device img { border-radius: 15px; }
 html[lang="ar"] .b-pair .b-device { max-width: 100%; }
+
+/* breathing room between consecutive project cards */
+.b-project + .b-project { margin-top: clamp(22px, 3.4vw, 34px); }
