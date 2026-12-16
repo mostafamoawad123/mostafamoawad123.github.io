@@ -1,8 +1,22 @@
+/* Arabic strings + language switch. English lives in the HTML. */
 (function () {
   var AR = {
-    'doc-title': 'مصطفى معوض — مطوّر تطبيقات الجوال، واجهات أمامية، تصميم تجربة المستخدم',
-    'doc-desc': 'مصطفى معوض، مطوّر تطبيقات جوال ومصمّم واجهات وتجربة مستخدم. خريج حديث في مجال البرمجة من بني سويف، مصر.',
+    /* page titles */
+    'doc-title-about': 'مصطفى معوض — مطوّر تطبيقات الجوال، واجهات أمامية، تصميم تجربة المستخدم',
+    'doc-desc-about': 'مصطفى معوض، مطوّر تطبيقات جوال ومصمّم واجهات وتجربة مستخدم. خريج حديث في مجال البرمجة من بني سويف، مصر.',
+    'doc-title-work': 'مصطفى معوض — أعمالي',
+    'doc-desc-work': 'أعمال مصطفى معوض: موقع طلبات لمطعم كشري يعمل الآن، ومشاريع تعلّم بـ Flutter.',
+    'doc-title-contact': 'مصطفى معوض — التواصل',
+    'doc-desc-contact': 'تواصل مع مصطفى معوض، مطوّر تطبيقات جوال ومصمّم واجهات في مصر: بريد إلكتروني، هاتف، واتساب.',
 
+    /* nav + footer */
+    'brand': 'مصطفى معوض',
+    'nav-about': 'نبذة عني',
+    'nav-work': 'أعمالي',
+    'nav-contact': 'التواصل',
+    'foot': '© 2026 مصطفى معوض',
+
+    /* hero */
     'hero-pill': 'ملف أعمال · 2026',
     'hero-name': 'مصطفى<br><span class="b-name-accent">معوض</span>',
     'hero-role': 'مطوّر تطبيقات الجوال · واجهات أمامية · تصميم تجربة المستخدم',
@@ -14,53 +28,56 @@
     'stat-grade-label': 'التقدير العام',
     'stat-city': 'بني سويف',
     'stat-city-label': 'مكان الإقامة',
-    'alt-photo': 'مصطفى معوض في بدلة داكنة وربطة عنق مخططة',
+    'alt-photo': 'مصطفى معوض ببدلة داكنة وربطة عنق، واقفًا أمام باب أبيض مقوّس بنقوش.',
 
+    /* about */
     'about-title': 'نبذة عني',
     'about-p1': 'خريج حديث من المعهد العالي للتكنولوجيا في بني سويف، قسم البرمجة، بتقدير عام جيد جدًا. مهتم بتطوير تطبيقات الجوال وتطوير الواجهات الأمامية وتصميم تجربة المستخدم، ولديه أساس قوي في مبادئ البرمجة مع تدريب عملي وشهادات.',
     'about-p2': 'يبني تطبيقات الجوال والواجهات الأمامية، ويصمم تجربة المستخدم والواجهة خلفها. وأحدث أعماله موقع طلبات أونلاين لمطعم كشري في فيصل بالجيزة، يعمل الآن ومصمم للموبايل، وله باك إند بـ Google Apps Script يسجّل كل طلب في Google Sheet.',
 
+    /* skills */
+    'skills-title': 'المهارات التقنية',
+    'skills-lead': 'اللغات والأدوات التي أبني بها فعليًا.',
+    'sk-mobile': 'تطبيقات الجوال',
+    'sk-mobile-3': 'تخزين محلي (SharedPreferences)',
+    'sk-web': 'واجهات الويب',
+    'sk-backend': 'الخلفية والبيانات',
+    'sk-design': 'التصميم',
+    'sk-design-1': 'تصميم تجربة المستخدم والواجهة',
+    'sk-office': 'تطبيقات المكتب',
+    'sk-office-1': 'تطبيقات الحاسوب والمكتب (ICDL)',
+
+    /* education */
+    'edu-title': 'التعليم والشهادات',
+    'edu-school': 'المعهد العالي للتكنولوجيا، بني سويف',
+    'edu-detail': 'قسم البرمجة · تخرّج 2026 · تقدير جيد جدًا',
+    'edu-certs': 'الشهادات: تطوير تطبيقات الجوال، تطوير الواجهات الأمامية، تصميم تجربة المستخدم، ICDL.',
+
+    /* work */
     'work-title': 'أعمال مختارة',
+    'work-lead': 'مشروع واحد منشور، وتطبيقات صغيرة بنيتها أثناء التعلّم.',
     'project-tag': 'مشروع منشور · 2026',
-    'project-title': 'Hind Koshary — موقع طلبات أونلاين',
+    'project-title': 'كشري هند — موقع طلبات أونلاين',
     'project-p1': 'موقع طلبات من صفحة واحدة لمطعم كشري يعمل على مدار الساعة في فيصل بالجيزة. الموقع بالعربية ومن اليمين إلى اليسار بالكامل، ومصمّم لاستخدامه بيد واحدة على الهاتف: القائمة كاملة مع سعر لكل حجم، وسلة تحتفظ بالإجمالي، ومناطق توصيل تُضاف إليها رسومها، وصفحة إتمام الطلب ترسل الطلب النهائي إلى واتساب المطعم.',
     'project-p2': 'خلف الصفحة يعمل نظام خلفي بـ Google Apps Script يسجّل كل طلب في Google Sheets، وتعرض لوحة خاصة بالموظفين وصفحة تنبيه مباشرة الطلبات الجديدة لحظة وصولها.',
     'project-open': 'افتح الموقع',
     'alt-project': 'موقع كشري هند على الهاتف: الشعار واسم المطعم وشارة العمل 24 ساعة وزرّا طلب عبر واتساب وعنوان التوصيل.',
 
+    /* learning projects */
     'learn-title': 'مشاريع التعلّم',
     'learn-note': 'تطبيقات صغيرة بنيتها أثناء تعلّم Flutter. هي تدريبات ومشاريع تعليمية، وليست أعمالًا لعملاء.',
+    'learn1-title': 'تطبيق المهام الذكي',
     'learn1-p': 'تطبيق مهام: تضيف مهمة فتُحفظ تلقائيًا، فتبقى موجودة بعد إغلاق التطبيق. وعدّاد يتابع عدد المهام المنجزة، ويمكن تعليم المهمة كمنجزة أو حذفها، ويتكيّف التخطيط مع حجم الشاشة.',
     'learn2-title': 'عرض النصوص وتحريكها <span class="b-learn-tag">قيد التطوير</span>',
     'learn2-p': 'تطبيق يعرض النصوص ويحرّكها، بسيط وخفيف، صُنع لعرض حديث للنبي محمد ﷺ كل يوم. ما زال في بدايته.',
+    'learn3-title': 'مؤقت متعدد السرعات',
     'learn3-p': 'ثلاثة مؤقتات تعمل في الوقت نفسه، بالميكروثانية والمللي ثانية والثانية، ولكل منها بدء وإيقاف وإلغاء.',
     'learn4-title': 'اليوم والتاريخ والوقت',
     'learn4-p': 'يعرض اليوم والتاريخ والوقت بشكل مباشر: يتغيّر اليوم عند منتصف الليل، وتتغيّر الساعة كل ثانية.',
     'learn5-title': 'متجر إلكتروني <span class="b-learn-tag">النسخة الأولى</span>',
     'learn5-p': 'التسجيل أو تسجيل الدخول، وصفحة رئيسية، ومنتجات في قائمة جانبية بأسعارها مع إضافة إلى السلة بضغطة واحدة، ثم سلة بإجمالي متجدد وزر للحذف قبل إتمام الطلب.',
 
-    'skills-title': 'المهارات التقنية',
-    'skill1': 'أساسيات البرمجة',
-    'skill2': 'تطوير تطبيقات الجوال',
-    'skill3': 'تطوير الواجهات الأمامية',
-    'skill4': 'تصميم تجربة المستخدم',
-    'skill5': 'تطبيقات الحاسوب والمكتب (ICDL)',
-
-    'edu-title': 'التعليم',
-    'edu-institute-label': 'المعهد',
-    'edu-institute-value': 'المعهد العالي للتكنولوجيا، بني سويف',
-    'edu-dept-label': 'القسم',
-    'edu-dept-value': 'البرمجة',
-    'edu-graduated-label': 'سنة التخرج',
-    'edu-grade-label': 'التقدير العام',
-    'edu-grade-value': 'جيد جدًا',
-
-    'cert-title': 'الشهادات',
-    'cert1': 'شهادة تطوير تطبيقات الجوال',
-    'cert2': 'شهادة تطوير الواجهات الأمامية',
-    'cert3': 'شهادة تصميم تجربة المستخدم',
-    'cert4': 'شهادة ICDL',
-
+    /* contact */
     'contact-title': 'التواصل',
     'contact-lead': 'لنبنِ شيئًا معًا.',
     'contact-email-label': 'البريد الإلكتروني',
@@ -69,18 +86,29 @@
     'contact-location': 'الفشن، بني سويف، مصر',
     'contact-whatsapp': 'راسلني على واتساب',
 
-    'foot': 'التفاصيل مأخوذة من السيرة الذاتية لمصطفى، ديسمبر 2026.'
+    /* form */
+    'form-title': 'أرسل رسالة',
+    'form-name': 'اسمك',
+    'form-name-ph': 'اسمك',
+    'form-email': 'بريدك الإلكتروني',
+    'form-email-ph': 'you@example.com',
+    'form-message': 'رسالتك',
+    'form-message-ph': 'اكتب رسالتك هنا',
+    'form-send': 'إرسال الرسالة',
+    'form-hint': 'تفضّل البريد؟ اكتب على <bdi>m.moawad.mostafa@gmail.com</bdi>'
   };
 
   var LABELS = {
-    en: { toDark: 'Switch to dark theme', toLight: 'Switch to light theme', toArabic: 'Switch to Arabic', langAria: 'Switch to Arabic' },
-    ar: { toDark: 'التبديل إلى الوضع الليلي', toLight: 'التبديل إلى الوضع النهاري', toArabic: 'Switch to Arabic', langAria: 'التبديل إلى الإنجليزية' }
+    en: { toDark: 'Switch to dark theme', toLight: 'Switch to light theme', langAria: 'Switch to Arabic' },
+    ar: { toDark: 'التبديل إلى الوضع الليلي', toLight: 'التبديل إلى الوضع النهاري', langAria: 'التبديل إلى الإنجليزية' }
   };
 
   var KEY = 'mm-lang';
   var html = document.documentElement;
+  var page = html.getAttribute('data-page') || 'about';
   var en = {};
   var enAlt = {};
+  var enPh = {};
   var titleEl = document.querySelector('title');
   var metaEl = document.querySelector('meta[name="description"]');
   var enTitle = titleEl ? titleEl.textContent : '';
@@ -97,6 +125,11 @@
     for (var j = 0; j < alts.length; j++) {
       var a = alts[j].getAttribute('data-i18n-alt');
       if (!(a in enAlt)) { enAlt[a] = alts[j].getAttribute('alt') || ''; }
+    }
+    var phs = document.querySelectorAll('[data-i18n-ph]');
+    for (var p = 0; p < phs.length; p++) {
+      var q = phs[p].getAttribute('data-i18n-ph');
+      if (!(q in enPh)) { enPh[q] = phs[p].getAttribute('placeholder') || ''; }
     }
   }
 
@@ -126,9 +159,20 @@
       var a = alts[j].getAttribute('data-i18n-alt');
       alts[j].setAttribute('alt', lang === 'ar' && AR[a] != null ? AR[a] : (enAlt[a] || ''));
     }
+    var phs = document.querySelectorAll('[data-i18n-ph]');
+    for (var p = 0; p < phs.length; p++) {
+      var q = phs[p].getAttribute('data-i18n-ph');
+      phs[p].setAttribute('placeholder', lang === 'ar' && AR[q] != null ? AR[q] : (enPh[q] || ''));
+    }
 
-    if (titleEl) { titleEl.textContent = lang === 'ar' ? AR['doc-title'] : enTitle; }
-    if (metaEl) { metaEl.setAttribute('content', lang === 'ar' ? AR['doc-desc'] : enDesc); }
+    if (titleEl) {
+      var tKey = 'doc-title-' + page;
+      titleEl.textContent = lang === 'ar' && AR[tKey] ? AR[tKey] : enTitle;
+    }
+    if (metaEl) {
+      var dKey = 'doc-desc-' + page;
+      metaEl.setAttribute('content', lang === 'ar' && AR[dKey] ? AR[dKey] : enDesc);
+    }
 
     var lb = document.getElementById('langToggle');
     if (lb) {
@@ -138,6 +182,8 @@
     }
     window.MM_LABELS = LABELS[lang];
     themeLabel();
+
+    document.dispatchEvent(new CustomEvent('mm:lang', { detail: { lang: lang } }));
   }
 
   try { lang = localStorage.getItem(KEY) === 'ar' ? 'ar' : 'en'; } catch (e) { lang = 'en'; }
