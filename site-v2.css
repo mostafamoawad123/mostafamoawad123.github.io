@@ -569,3 +569,6 @@ html[lang="ar"] .b-pair .b-device { max-width: 100%; }
 
 /* breathing room between consecutive project cards */
 .b-project + .b-project { margin-top: clamp(22px, 3.4vw, 34px); }
+
+/* اسم عربي تحت العنوان الإنجليزي في كروت المشاريع */
+.b-ar-name { display: block; margin-top: 6px; font-size: 0.72em; font-weight: 600; color: var(--b-ink-2); letter-spacing: 0; }
