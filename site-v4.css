@@ -648,3 +648,15 @@ html[dir="rtl"] .b-profile .b-name {
 .b-ar-name { display: block; margin-top: 6px; font-size: 0.72em; font-weight: 600; color: var(--b-ink-2); letter-spacing: 0; }
 html[dir="rtl"] .b-ar-name { color: var(--b-ink-2); }
 .b-work-more { margin: 24px 0 0; }
+
+/* كروت بثلاث صور جانب بعضها */
+.b-project-visual.b-pair {
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  gap: clamp(12px, 2.8vw, 20px);
+  align-items: center;
+  width: 100%;
+}
+.b-pair .b-device { max-width: 100%; padding: 5px; border-radius: 20px; }
+.b-pair .b-device img { border-radius: 15px; }
+html[lang="ar"] .b-pair .b-device { max-width: 100%; }
