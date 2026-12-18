@@ -638,3 +638,15 @@ html[dir="rtl"] .b-profile .b-name {
   .b-avatar { --avatar: 116px; margin-top: calc(-1 * var(--avatar) * 0.5); }
   .b-identity { padding-top: 4px; }
 }
+
+/* ---------- wide desktop: استخدم عرض الشاشة ---------- */
+@media (min-width: 1280px) {
+  .b-shell { max-width: 1360px; }
+  .b-nav-inner { max-width: 1360px; }
+  .b-photo-stack { max-width: 400px; }
+}
+@media (min-width: 1600px) {
+  .b-shell { max-width: 1440px; }
+  .b-nav-inner { max-width: 1440px; }
+  .b-skill-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+}

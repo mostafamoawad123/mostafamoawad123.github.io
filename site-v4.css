@@ -660,3 +660,15 @@ html[dir="rtl"] .b-ar-name { color: var(--b-ink-2); }
 .b-pair .b-device { max-width: 100%; padding: 5px; border-radius: 20px; }
 .b-pair .b-device img { border-radius: 15px; }
 html[lang="ar"] .b-pair .b-device { max-width: 100%; }
+
+/* ---------- wide desktop: استخدم عرض الشاشة ---------- */
+@media (min-width: 1280px) {
+  .b-shell { max-width: 1360px; }
+  .b-nav-inner { max-width: 1360px; }
+  .b-photo-stack { max-width: 400px; }
+}
+@media (min-width: 1600px) {
+  .b-shell { max-width: 1440px; }
+  .b-nav-inner { max-width: 1440px; }
+  .b-skill-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+}
